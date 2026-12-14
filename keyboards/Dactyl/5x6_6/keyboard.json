@@ -34,7 +34,7 @@
         }
     }
     
-    "processor": "rp2040",
+    "processor": "RP2040",
     "bootloader": "caterina",
     "layouts": {
         "LAYOUT_split_5x6_6": {
