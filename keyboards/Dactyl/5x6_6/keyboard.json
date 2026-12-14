@@ -2,7 +2,7 @@
     "manufacturer": "QMK",
     "keyboard_name": "Dactyl Manuform 5x6+6",
     "url": "https://github.com/fgoodwin/dactyl-manuform-5x6_6/tree/main/5x6_6",
-    "maintainer": "fgoodwin",
+    "maintainer": "ItsToxsec",
     "usb": {
         "vid": "0x444D",
         "pid": "0x3536",
