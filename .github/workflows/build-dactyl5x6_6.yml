@@ -1,13 +1,13 @@
-name: Build Dactyl 5x6_6 Vial Firmware
+name: Build dactyl 5x6_6 Vial Firmware
 
 on:
   push:
     paths:
-      - "keyboards/Dactyl/**"
+      - "keyboards/dactyl/**"
       - ".github/workflows/build-dactyl5x6_6.yml"
   pull_request:
     paths:
-      - "keyboards/Dactyl/**"
+      - "keyboards/dactyl/**"
       - ".github/workflows/build-dactyl5x6_6.yml"
   workflow_dispatch:
 
@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   build:
-    name: Dactyl5x6_6 / ${{ matrix.keymap }}
+    name: dactyl5x6_6 / ${{ matrix.keymap }}
     runs-on: ubuntu-latest
 
     strategy:
@@ -76,7 +76,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          qmk compile -kb Dactyl/5x6_6 -km "${{ matrix.keymap }}"
+          qmk compile -kb dactyl/5x6_6 -km "${{ matrix.keymap }}"
 
       - name: Collect firmware
         if: success()
@@ -100,7 +100,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: Dactyl5x6_6-${{ matrix.keymap }}-${{ github.sha }}
+          name: dactyl5x6_6-${{ matrix.keymap }}-${{ github.sha }}
           path: firmware/*
           if-no-files-found: error
           retention-days: 30
